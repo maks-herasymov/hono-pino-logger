@@ -39,6 +39,7 @@
     "typescript": "^5.4.5"
   },
   "peerDependencies": {
-    "hono": ">=4.*"
+    "hono": ">=4.*",
+    "pino": ">=8.20.0"
   }
 }
