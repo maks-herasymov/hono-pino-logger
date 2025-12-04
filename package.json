@@ -29,16 +29,15 @@
     "registry": "https://registry.npmjs.org",
     "access": "public"
   },
-  "dependencies": {
-    "pino": "^8.20.0"
-  },
   "devDependencies": {
     "hono": "^4.2.3",
+    "pino": "8.20.0",
     "prettier": "^3.2.5",
     "tsup": "^8.0.2",
     "typescript": "^5.4.5"
   },
   "peerDependencies": {
-    "hono": ">=4.*"
+    "hono": ">=4.*",
+    "pino": "^8.20.0"
   }
 }
